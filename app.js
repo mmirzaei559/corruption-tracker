@@ -156,8 +156,24 @@ async function init() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     state.events = data.events;
+
+    const params = new URLSearchParams(location.search);
+    const qRaw = params.get('q') || '';
+    state.query = qRaw.trim().toLowerCase();
+    state.category = params.get('category') || '';
+    state.status = params.get('status') || '';
+    state.sort = params.get('sort') || 'newest';
+
     renderStats(data);
     setupFilters(data.events);
+
+    els.q.value = qRaw;
+    if ([...els.category.options].some((o) => o.value === state.category)) els.category.value = state.category;
+    else state.category = '';
+    if ([...els.status.options].some((o) => o.value === state.status)) els.status.value = state.status;
+    else state.status = '';
+    els.sort.value = state.sort;
+
     render();
   } catch (error) {
     els.list.innerHTML = '';
