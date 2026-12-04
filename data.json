@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "title": "The American Corruption Tracker",
+    "subtitle": "Money, power, and abuse of office — sourced, labelled, and searchable.",
+    "coverageStart": "2025-01-20",
+    "updated": "2026-12-04",
+    "bounty": "https://poidh.xyz/base/bounty/1577",
+    "methodology": "Events are curated from public investigative journalism, official records and government filings. Each entry is labelled Documented, Allegation, Investigation or Official finding. This is a curated subset, not an exhaustive list. Every entry links to its primary or best available reporting so readers can verify it independently.",
+    "disclaimer": "An independent project built for POIDH bounty base/1577. It is not affiliated with any person or organisation named. An allegation is not a finding of guilt; an investigation is not a conviction. Where sources disagree — especially on casualty figures — the disagreement is noted."
+  },
+  "events": [
+    {
+      "id": "minab-school-strike",
+      "date": "2026-02-28",
+      "title": "US strike destroys Minab school, killing scores of children",
+      "category": "Abuse of power / military",
+      "actors": ["US military", "Trump administration", "Pete Hegseth"],
+      "status": "investigation",
+      "statusLabel": "Investigation / allegation",
+      "summary": "A strike destroyed the Shajareh Tayyebeh primary school in Minab, Iran, on the opening day of the US–Israel war with Iran. Iranian authorities report 168 killed, including about 120 children; independent investigations (AP, BBC, Amnesty International, UN OHCHR) attribute the strike to a US Tomahawk missile. The US has not admitted responsibility and a Pentagon investigation remains unresolved; a UN fact-finding mission said there are “reasonable grounds” to believe US forces committed a war crime. US officials deny deliberately targeting civilians.",
+      "note": "Casualty figures vary by source: Iran reports 168; a Minab prosecutor confirmed 156 identified dead including 120 children; Amnesty says it could not independently corroborate the total.",
+      "sources": [
+        { "name": "Associated Press", "url": "https://apnews.com/article/iran-minab-school-children-killed-d1edcacd8bd3fc64badaa5a4caf184c9" },
+        { "name": "BBC News", "url": "https://www.bbc.com/news/articles/cewrx0ldlkko" },
+        { "name": "Amnesty International", "url": "https://amnesty.ca/human-rights-news/usa-iran-deadly-school-attack-investigation" },
+        { "name": "UN OHCHR", "url": "https://www.ohchr.org/en/statements-and-speeches/2026/03/turk-statement-protection-children-and-educational-institutions" },
+        { "name": "The Guardian", "url": "https://www.theguardian.com/global-development/2026/mar/03/minab-school-bombing-how-the-worst-mass-casualty-event-of-the-iran-war-unfolded-a-visual-guide" }
+      ]
+    },
+    {
+      "id": "lamerd-sports-hall-strike",
+      "date": "2026-02-28",
+      "title": "New US missile hits Lamerd sports hall, killing children at practice",
+      "category": "Abuse of power / military",
+      "actors": ["US military", "Trump administration", "Pete Hegseth"],
+      "status": "investigation",
+      "statusLabel": "Investigation / allegation",
+      "summary": "Hours after the Minab school strike, missiles struck a sports hall, a school and nearby residential areas in Lamerd, Fars province. A girls' volleyball team was practising inside the hall and a football game was being played outside when the strikes hit. At least 21 civilians were killed, including children and teenagers, and about 100 were injured. Visual analysis by The New York Times and weapons experts identified the weapon as the US Precision Strike Missile (PrSM), a new system not previously used in combat; the Pentagon has not confirmed its use. A UN fact-finding mission later said there are reasonable grounds to believe US forces committed war crimes in the Minab and Lamerd attacks.",
+      "note": "Casualty figures vary: local officials initially reported 18 killed; later reports cite at least 21 killed and roughly 100 injured. The US has not confirmed the weapon's use or responsibility.",
+      "sources": [
+        { "name": "Middle East Eye", "url": "https://www.middleeasteye.net/news/shadow-minab-inside-us-testing-new-missiles-irans-lamerd" },
+        { "name": "The New York Times (via Euronews)", "url": "https://parsi.euronews.com/2026/03/31/nyt-report-untested-us-missile-hits-tehran-school-gym-civilian-casualties-2026" },
+        { "name": "Drop Site News", "url": "https://www.dropsitenews.com/p/iran-lamerd-sports-hall-teenage-girls-killed-us-israel-war" },
+        { "name": "BBC Persian", "url": "https://www.bbc.com/persian/articles/cy8gzy72rn8o" },
+        { "name": "Airwars (via News24)", "url": "https://news24online.com/world/us-new-deadly-missile-under-fire-after-civilians-killed-50-metres-from-blast-site-in-iran-what-is-this-prsm-weapon-and-why-is-it-feared/914157" },
+        { "name": "Wikipedia — 2026 Lamerd sports hall attack", "url": "https://en.wikipedia.org/wiki/2026_Lamerd_sports_hall_attack" }
+      ]
+    },
+    {
+      "id": "trump-tv-trademark",
+      "date": "2026-09-24",
+      "title": "Trump Organization trademarked “TRUMP TV” days after the White House launched a channel of the same name",
+      "category": "Conflicts of interest",
+      "actors": ["The Trump Organization", "The White House"],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "The Trump Organization filed a trademark for “TRUMP TV” days after the White House launched a video channel by the same name, according to CREW’s conflict-of-interest tracker.",
+      "sources": [
+        { "name": "CREW — Tracking Trump’s conflicts", "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/tracking-trumps-visits-to-his-properties-and-other-conflicts-of-interest" }
+      ]
+    },
+    {
+      "id": "irish-whiskey-doonbeg",
+      "date": "2026-09-13",
+      "title": "Tariff decision announced from Trump’s own Irish resort",
+      "category": "Conflicts of interest",
+      "actors": ["Donald Trump", "The Trump Organization"],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "Trump announced he would remove the 10% tariff on Irish whiskey during the closing ceremony of the Irish Open at Trump’s Doonbeg resort, blending a policy decision with a personal business venue.",
+      "sources": [
+        { "name": "CREW — Tracking Trump’s conflicts", "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/tracking-trumps-visits-to-his-properties-and-other-conflicts-of-interest" }
+      ]
+    },
+    {
+      "id": "wlf-bank-charter",
+      "date": "2026-08-14",
+      "title": "Regulator grants World Liberty Financial preliminary bank approval",
+      "category": "Pay-to-play",
+      "actors": ["Office of the Comptroller of the Currency", "World Liberty Financial", "Eric Trump", "Donald Trump Jr."],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "The Office of the Comptroller of the Currency granted World Liberty Financial — the Trump family-backed crypto venture — preliminary approval to operate a federally chartered trust bank, granting it new powers and credibility. Critics say the approval raises conflict-of-interest questions given the family’s stake.",
+      "sources": [
+        { "name": "CREW — Tracking Trump’s conflicts", "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/tracking-trumps-visits-to-his-properties-and-other-conflicts-of-interest" },
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "reliance-oil-deals",
+      "date": "2026-03-01",
+      "title": "Oil policy aligned with a company that paid Trump entities millions",
+      "category": "Pay-to-play",
+      "actors": ["Reliance Industries", "Donald Trump", "The Trump Organization"],
+      "status": "documented",
+      "statusLabel": "Documented reporting",
+      "summary": "An arm of India’s Reliance Industries paid $10 million in 2024 and $1.5 million in 2025 in “development fees” to Trump’s company for licensing on Mumbai and Hyderabad projects. In February 2026 the administration granted Reliance a Venezuelan oil license, and in March Trump publicly touted a Reliance refinery project in Texas. Neither property deal had been formally announced.",
+      "sources": [
+        { "name": "CREW — Rewarding foreign business partners", "url": "https://www.citizensforethics.org/reports-investigations/crew-investigations/trumps-administration-keeps-rewarding-his-foreign-business-partners/" }
+      ]
+    },
+    {
+      "id": "fifteen-companies-pet-projects",
+      "date": "2026-06-30",
+      "title": "Fifteen companies funded at least three of Trump’s pet projects",
+      "category": "Pay-to-play",
+      "actors": ["Meta", "Amazon", "Google", "Coinbase", "The White House"],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "CREW found that 15 companies contributed to three or more of Trump’s pet projects — including the inauguration, the White House ballroom, the Kennedy Center rebrand, “Trump Accounts” and political committees. Thirteen of the 15 had met with Trump or joined him on travel or at events; all had business before the government.",
+      "sources": [
+        { "name": "CREW — 15 companies and Trump’s pet projects", "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/fifteen-companies-have-contributed-to-at-least-three-of-trumps-pet-projects/" }
+      ]
+    },
+    {
+      "id": "trump-2b-year",
+      "date": "2026-08-13",
+      "title": "Trump reported at least $2.2 billion in revenue in his first year back",
+      "category": "Conflicts of interest",
+      "actors": ["Donald Trump", "The Trump Organization"],
+      "status": "documented",
+      "statusLabel": "Documented (financial disclosure)",
+      "summary": "Trump reported making at least $2.2 billion in 2025 — more than the $1.6 billion he brought in across his entire first term — driven by crypto ventures, licensing deals, foreign developments, merchandise and other revenue streams tied to the presidency.",
+      "sources": [
+        { "name": "CREW — 10 ways Trump is more corrupt this term", "url": "https://www.citizensforethics.org/reports-investigations/crew-reports/10-ways-president-trump-is-more-corrupt-this-term/" },
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "pardons-1500",
+      "date": "2026-10-07",
+      "title": "More than 1,500 pardons in the first year, including January 6 defendants",
+      "category": "Pardons & prosecutions",
+      "actors": ["Donald Trump", "US Department of Justice"],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "In the first year of his second term Trump pardoned more than 1,500 people, including nearly everyone convicted in connection with the January 6 insurrection. By comparison, President Biden pardoned 80 people during his entire presidency.",
+      "sources": [
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "cz-pardon",
+      "date": "2025-10-23",
+      "title": "Binance founder pardoned after a multi-billion-dollar crypto investment",
+      "category": "Pardons & prosecutions",
+      "actors": ["Donald Trump", "Changpeng Zhao", "World Liberty Financial"],
+      "status": "allegation",
+      "statusLabel": "Allegation / documented reporting",
+      "summary": "Trump pardoned Binance CEO Changpeng Zhao in October 2025. The pardon came shortly after Zhao was involved in a $2 billion investment in World Liberty Financial, the Trump sons’ crypto company. Critics allege a pay-to-play link; the administration denies a quid pro quo.",
+      "sources": [
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "adani-charges-dropped",
+      "date": "2026-08-01",
+      "title": "Federal charges against Gautam Adani dropped after a $10 billion investment pledge",
+      "category": "Pardons & prosecutions",
+      "actors": ["US Department of Justice", "Gautam Adani", "Donald Trump"],
+      "status": "allegation",
+      "statusLabel": "Allegation / documented reporting",
+      "summary": "In August 2026 a federal judge dropped criminal charges against Gautam Adani, India’s wealthiest person, after the Department of Justice requested dismissal. Adani had pledged to invest $10 billion and had hired one of Trump’s personal attorneys. The DOJ has not accepted that politics motivated the dismissal.",
+      "sources": [
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "truth-api",
+      "date": "2026-08-01",
+      "title": "Trump Media began selling priority access to presidential posts",
+      "category": "Pay-to-play",
+      "actors": ["Trump Media & Technology Group", "Donald Trump"],
+      "status": "documented",
+      "statusLabel": "Documented",
+      "summary": "Trump Media launched the “Truth API,” selling real-time, priority access to posts from the most-followed accounts on Truth Social — including the president’s — to traders and investors. Critics say the administration is selling faster access to market-moving government communications.",
+      "sources": [
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "qatar-jet",
+      "date": "2026-05-01",
+      "title": "Qatar’s gift of a jet for Air Force One raises emoluments questions",
+      "category": "Emoluments",
+      "actors": ["Government of Qatar", "Donald Trump", "US Department of Defense"],
+      "status": "allegation",
+      "statusLabel": "Allegation / litigation",
+      "summary": "Qatar offered a luxury jet to be used as Air Force One. Watchdog groups and lawsuits argue the gift may violate the Constitution’s Emoluments Clauses and ethics rules; the administration says the arrangement is lawful and follows the transfer process.",
+      "sources": [
+        { "name": "American Oversight", "url": "https://americanoversight.org/investigation/corruption-in-the-second-trump-administration-foia-watchdog/" }
+      ]
+    },
+    {
+      "id": "noem-dhs-ads",
+      "date": "2025-11-01",
+      "title": "Firm tied to DHS leadership received part of $220 million in ad contracts",
+      "category": "Personnel & agencies",
+      "actors": ["Kristi Noem", "Corey Lewandowski", "US Department of Homeland Security"],
+      "status": "documented",
+      "statusLabel": "Documented reporting",
+      "summary": "ProPublica reported that a firm tied to then-DHS Secretary Kristi Noem’s circle — run by the husband of her chief DHS aide — secretly received part of $220 million in DHS advertising contracts that prominently featured Noem. Noem said Trump approved the spending; the president later denied it. Her handling of contracts was reported as a catalyst for her ouster in early 2026.",
+      "sources": [
+        { "name": "ProPublica (via catalogue)", "url": "https://intel.innerpulse.net/doc/trump-administration-corruption-allegations-investigations-and-ethics.pdf" }
+      ]
+    },
+    {
+      "id": "doj-watchdogs-gutted",
+      "date": "2026-08-06",
+      "title": "At Trump’s DOJ, watchdogs gutted as misconduct complaints hit a 20-year high",
+      "category": "Abuse of power",
+      "actors": ["US Department of Justice", "Donald Trump"],
+      "status": "documented",
+      "statusLabel": "Documented reporting",
+      "summary": "Reuters reported that two Justice Department watchdog offices saw significant staff departures under Trump while complaints hit a 20-year high and investigations fell to a 20-year low. Federal judges accused the DOJ of an extraordinary spate of misconduct, including false statements and failing to comply with court orders.",
+      "sources": [
+        { "name": "Reuters", "url": "https://www.reuters.com/legal/litigation/trumps-doj-watchdogs-gutted-misconduct-complaints-soar-2026-08-06" }
+      ]
+    },
+    {
+      "id": "collins-probe",
+      "date": "2026-09-22",
+      "title": "FBI sought a pay-to-play probe involving Sen. Susan Collins before the unit was gutted",
+      "category": "Pardons & prosecutions",
+      "actors": ["Susan Collins", "US Department of Justice", "Donald Trump"],
+      "status": "allegation",
+      "statusLabel": "Allegation / investigation",
+      "summary": "In 2024 the FBI sought to launch a sweeping pay-to-play investigation examining interactions between Sen. Susan Collins and a top donor, records and emails showed. ProPublica reported that Trump later gutted the unit in charge. No charges have been brought; the reporting describes an investigation, not a finding of guilt.",
+      "sources": [
+        { "name": "ProPublica", "url": "https://www.propublica.org/article/fbi-susan-collins-navatek-campaign-donations-investigation" }
+      ]
+    },
+    {
+      "id": "graham-clyburn-probe",
+      "date": "2026-10-20",
+      "title": "FBI bribery probe touched Lindsey Graham and James Clyburn",
+      "category": "Pardons & prosecutions",
+      "actors": ["Lindsey Graham", "James Clyburn", "US Department of Justice"],
+      "status": "allegation",
+      "statusLabel": "Allegation / investigation",
+      "summary": "ProPublica reported that an FBI investigation into bribery on Capitol Hill examined interactions involving Sens. Lindsey Graham and James Clyburn, centered on a contractor’s steakhouse dinner. The reporting describes allegations and an investigation; no finding of guilt has been established.",
+      "sources": [
+        { "name": "ProPublica", "url": "https://www.propublica.org/article/navatek-lindsey-graham-jim-clyburn-fbi-anti-corruption-bribery" }
+      ]
+    },
+    {
+      "id": "habba-50m",
+      "date": "2026-10-21",
+      "title": "Alina Habba secured a $50 million job tied to a pardoned banker",
+      "category": "Personnel & agencies",
+      "actors": ["Alina Habba", "US Department of Justice", "Donald Trump"],
+      "status": "allegation",
+      "statusLabel": "Allegation / documented reporting",
+      "summary": "CNN, citing New York Times reporting, described a Trump ally — married to a Turkish investor — accepting a job paying $50 million while serving as a top adviser in Trump’s Justice Department, shortly before the Venezuelan banker who hired her received a pardon he had sought. She denied any role in the pardon.",
+      "sources": [
+        { "name": "CNN", "url": "https://www.cnn.com/2026/10/21/politics/trump-corruption-midterms" }
+      ]
+    },
+    {
+      "id": "trump-517-trades",
+      "date": "2026-10-08",
+      "title": "Trump disclosed 517 securities trades, including up to $25 million in Meta stock",
+      "category": "Conflicts of interest",
+      "actors": ["Donald Trump", "Office of Government Ethics"],
+      "status": "documented",
+      "statusLabel": "Documented (OGE filing)",
+      "summary": "The Office of Government Ethics published an 18-page periodic transaction report showing 517 securities transactions in President Trump’s accounts during August 2026, led by a purchase of Meta stock valued at $5 million to $25 million.",
+      "sources": [
+        { "name": "Standing Record (OGE filing)", "url": "https://standingrecord.com/abuses/participation-despite-conflict-of-interest/" }
+      ]
+    },
+    {
+      "id": "spacex-bonds",
+      "date": "2026-08-18",
+      "title": "Trump bought up to $5 million in SpaceX bonds before signing a space-launch memo",
+      "category": "Conflicts of interest",
+      "actors": ["Donald Trump", "SpaceX", "Office of Government Ethics"],
+      "status": "documented",
+      "statusLabel": "Documented (OGE filing)",
+      "summary": "Trump’s account bought between $1,000,001 and $5 million of senior unsecured SpaceX notes two days before he signed a memorandum to expand commercial space launches, according to a periodic transaction report the Office of Government Ethics made public on October 8, 2026.",
+      "sources": [
+        { "name": "Standing Record (OGE filing)", "url": "https://standingrecord.com/abuses/participation-despite-conflict-of-interest/" }
+      ]
+    },
+    {
+      "id": "fossil-fuel-deal",
+      "date": "2026-09-23",
+      "title": "Senate report: the fossil-fuel industry “bought” the administration",
+      "category": "Pay-to-play",
+      "actors": ["Fossil fuel industry", "Environmental Protection Agency", "Donald Trump"],
+      "status": "finding",
+      "statusLabel": "Official finding (Senate Democratic staff report)",
+      "summary": "A Senate Environment & Public Works Democratic staff report, drawing on 19 investigations into EPA rollbacks and analyses of campaign finance, found that oil and gas interests gave hundreds of millions after Trump asked executives for $1 billion at a 2024 Mar-a-Lago fundraiser, and that the administration then delivered deregulation and exemptions worth hundreds of billions. The report is a partisan staff document, not a court finding.",
+      "sources": [
+        { "name": "US Senate EPW (PDF)", "url": "https://www.epw.senate.gov/public/_cache/files/5/9/59c00f03-c375-4266-9bc9-51c1fb1ccc90/BD367324A2B0FF111B29E228E3C339AA1C8E84E703CED38A6644E80E040CB213.polluter-report-final.pdf" }
+      ]
+    }
+  ]
+}
